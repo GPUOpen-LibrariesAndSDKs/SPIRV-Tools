@@ -14,7 +14,7 @@ vars = {
 
   're2_revision': 'f8d59480c652c6ced3de7de5a54f43769c6feb1a',
 
-  'spirv_headers_revision': '07ddb1c0f1ffa929262d4568481a692bb0fb1535',
+  'spirv_headers_revision': '7944ae8122329d77f6618b5984bd95335828eb1a',
 }
 
 deps = {
